@@ -1,0 +1,133 @@
+/* General Styles */
+body {
+  margin: 0;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #111; /* Dark background for contrast */
+  color: #f5f5f5;
+  line-height: 1.6;
+}
+
+/* Header */
+header {
+  background-color: #faff70; /* Lemon yellow */
+  color: #111;
+  text-align: center;
+  padding: 2rem 1rem;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 2.5rem;
+  font-weight: bold;
+}
+
+header p {
+  margin: 0.5rem 0 0;
+  font-size: 1.2rem;
+  font-weight: 500;
+}
+
+/* Sections */
+section {
+  padding: 2rem;
+  max-width: 900px;
+  margin: auto;
+}
+
+section h2 {
+  color: #faff70; /* Lemon yellow */
+  border-bottom: 2px solid #faff70;
+  display: inline-block;
+  margin-bottom: 1rem;
+  font-size: 1.8rem;
+}
+
+/* About */
+#about p {
+  font-size: 1.1rem;
+  color: #ddd;
+}
+
+/* Skills */
+#skills ul {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+#skills li {
+  background: #222;
+  border: 1px solid #faff70;
+  padding: 0.6rem 1rem;
+  border-radius: 8px;
+  font-weight: bold;
+  color: #faff70;
+  transition: 0.3s;
+}
+
+#skills li:hover {
+  background: #faff70;
+  color: #111;
+  cursor: pointer;
+}
+
+/* Projects */
+#projects div {
+  background: #1a1a1a;
+  padding: 1.5rem;
+  border-radius: 10px;
+  margin-bottom: 1.5rem;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.3);
+}
+
+#projects h3 {
+  margin-top: 0;
+  color: #faff70;
+}
+
+.button {
+  display: inline-block;
+  background: #faff70;
+  color: #111;
+  padding: 0.5rem 1.2rem;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.button:hover {
+  background: #111;
+  color: #faff70;
+  border: 1px solid #faff70;
+}
+
+/* Contact */
+#contact p, #contact a {
+  font-size: 1.1rem;
+  color: #ddd;
+}
+
+#contact a {
+  display: inline-block;
+  margin-top: 0.5rem;
+  text-decoration: none;
+  font-weight: bold;
+  color: #faff70;
+  transition: 0.3s;
+}
+
+#contact a:hover {
+  color: #fff;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 1rem;
+  background: #222;
+  color: #aaa;
+  font-size: 0.9rem;
+}
